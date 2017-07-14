@@ -1,0 +1,12 @@
+=== 开发过程中，最好在主build.gradle中添加下面代码
+
+defaultConfig {  
+    ndk {  
+        abiFilters "armeabi", "armeabi-v7a", "x86"  
+    }  
+} 
+
+具体参考:
+1. http://blog.csdn.net/justfwd/article/details/49308199
+2. http://gnaixx.cc/2016/09/07/android-so-abi
+3. http://blog.csdn.net/androidstar_cn/article/details/52551805
