@@ -1,0 +1,8 @@
+1. 首先需要配置android的sdk的环境变量，path里面添加..sdk/platform-tools和..sdk/tools
+2. cmd打开终端
+3. 查看已连接的所有手机设备
+   adb devices 
+4. 如果只有一个终端, 输入指令即可安装
+   adb install [apk完整路径]
+5. 如果多个终端, 输入指令即可安装
+   adb -s [设备名称] install [apk完整路径]
